@@ -1,0 +1,363 @@
+.contact-section{
+    min-height:100vh;
+    padding:120px 8%;
+    background:#050505;
+    color:white;
+}
+
+/* =====================
+   HEADER
+===================== */
+
+.contact-header{
+    margin-bottom:90px;
+}
+
+.contact-tag{
+    color:#8b5cf6;
+    letter-spacing:3px;
+    font-size:.85rem;
+    margin-bottom:20px;
+}
+
+.contact-title{
+    font-size:clamp(3rem,7vw,7rem);
+    line-height:.9;
+    font-weight:900;
+    margin-bottom:25px;
+}
+
+.contact-description{
+    max-width:700px;
+    color:rgba(255,255,255,.7);
+    line-height:1.8;
+    font-size:1.1rem;
+}
+
+/* =====================
+   GRID
+===================== */
+
+.contact-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    1fr 1.2fr;
+
+    gap:30px;
+}
+
+/* =====================
+   GLASS CARD
+===================== */
+
+.contact-info-card,
+.contact-form-card{
+
+    background:
+    rgba(255,255,255,.05);
+
+    backdrop-filter:blur(18px);
+
+    border:
+    1px solid rgba(255,255,255,.08);
+
+    border-radius:30px;
+
+    padding:35px;
+
+    position:relative;
+
+    overflow:hidden;
+
+    transition:.4s ease;
+}
+
+.contact-info-card::before,
+.contact-form-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:400px;
+    height:400px;
+
+    background:
+    radial-gradient(
+      circle,
+      rgba(139,92,246,.25),
+      transparent 70%
+    );
+
+    top:-200px;
+    right:-200px;
+
+    opacity:0;
+
+    transition:.5s;
+}
+
+.contact-info-card:hover::before,
+.contact-form-card:hover::before{
+    opacity:1;
+}
+
+.contact-info-card:hover,
+.contact-form-card:hover{
+
+    transform:
+    translateY(-10px);
+
+    border-color:
+    rgba(139,92,246,.4);
+
+    box-shadow:
+    0 0 40px rgba(139,92,246,.2);
+}
+
+/* =====================
+   TEXT
+===================== */
+
+.mini-label{
+
+    color:#8b5cf6;
+
+    letter-spacing:2px;
+
+    font-size:.8rem;
+}
+
+.contact-info-card h3{
+
+    margin-top:15px;
+
+    font-size:2rem;
+}
+
+.contact-info-card p{
+
+    margin-top:20px;
+
+    color:
+    rgba(255,255,255,.75);
+
+    line-height:1.8;
+}
+
+/* =====================
+   STATUS
+===================== */
+
+.availability{
+
+    margin-top:25px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+}
+
+.pulse{
+
+    width:12px;
+    height:12px;
+
+    border-radius:50%;
+
+    background:#00ff99;
+
+    animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+
+    0%{
+        box-shadow:
+        0 0 0 0 rgba(0,255,153,.7);
+    }
+
+    70%{
+        box-shadow:
+        0 0 0 14px rgba(0,255,153,0);
+    }
+
+    100%{
+        box-shadow:
+        0 0 0 0 rgba(0,255,153,0);
+    }
+}
+
+/* =====================
+   CONTACT METHODS
+===================== */
+
+.contact-methods{
+    margin-top:35px;
+}
+
+.contact-item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-bottom:18px;
+}
+
+.contact-item svg{
+    color:#8b5cf6;
+}
+
+/* =====================
+   SOCIALS
+===================== */
+
+.social-links{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-top:30px;
+}
+
+.social-links a{
+
+    width:50px;
+    height:50px;
+
+    display:flex;
+
+    align-items:center;
+    justify-content:center;
+
+    border-radius:50%;
+
+    text-decoration:none;
+
+    color:white;
+
+    background:
+    rgba(255,255,255,.08);
+
+    transition:.3s;
+}
+
+.social-links a:hover{
+
+    transform:
+    translateY(-5px);
+
+    background:
+    rgba(139,92,246,.25);
+
+    box-shadow:
+    0 0 20px rgba(139,92,246,.4);
+}
+
+/* =====================
+   FORM
+===================== */
+
+form{
+    margin-top:25px;
+}
+
+.input-group{
+    margin-bottom:18px;
+}
+
+input,
+textarea{
+
+    width:100%;
+
+    padding:16px;
+
+    border-radius:16px;
+
+    border:
+    1px solid rgba(255,255,255,.08);
+
+    background:
+    rgba(255,255,255,.05);
+
+    color:white;
+
+    outline:none;
+
+    transition:.3s;
+}
+
+input:focus,
+textarea:focus{
+
+    border-color:
+    #8b5cf6;
+
+    box-shadow:
+    0 0 20px rgba(139,92,246,.25);
+}
+
+textarea{
+    resize:none;
+}
+
+.send-btn{
+
+    width:100%;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:18px;
+
+    cursor:pointer;
+
+    color:white;
+
+    font-weight:700;
+
+    font-size:1rem;
+
+    background:
+    linear-gradient(
+      135deg,
+      #8b5cf6,
+      #6d28d9
+    );
+
+    transition:.3s;
+}
+
+.send-btn:hover{
+
+    transform:
+    translateY(-3px);
+
+    box-shadow:
+    0 0 30px rgba(139,92,246,.6);
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+
+@media(max-width:900px){
+
+    .contact-grid{
+        grid-template-columns:1fr;
+    }
+
+    .contact-title{
+        font-size:clamp(3rem,12vw,5rem);
+    }
+}

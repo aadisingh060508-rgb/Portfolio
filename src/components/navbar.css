@@ -1,0 +1,204 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:#050505;
+}
+
+/* =========================
+   FLOATING NAVBAR
+========================= */
+
+.navbar-container{
+    position:fixed;
+    top:20px;
+    left:0;
+    width:100%;
+    display:flex;
+    justify-content:center;
+    z-index:1000;
+    pointer-events:none;
+}
+
+.navbar-island{
+    width:min(900px,92%);
+    height:72px;
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+
+    padding:0 28px;
+
+    border-radius:999px;
+
+    pointer-events:auto;
+
+    background:
+    rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(12px);
+    -webkit-backdrop-filter:blur(12px);
+
+    border:1px solid
+    rgba(255,255,255,0.15);
+
+    box-shadow:
+    0 8px 32px rgba(0,0,0,0.35),
+    inset 0 1px 0 rgba(255,255,255,0.15);
+
+    transition:all .35s ease;
+}
+
+.navbar-island:hover{
+    background:
+    rgba(255,255,255,0.1);
+
+    border-color:
+    rgba(255,255,255,0.2);
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.logo{
+    font-size:1rem;
+    font-weight:700;
+    letter-spacing:3px;
+    color:white;
+}
+
+/* =========================
+   LINKS
+========================= */
+
+.nav-links{
+    display:flex;
+    gap:40px;
+    list-style:none;
+}
+
+.nav-link{
+    position:relative;
+
+    display:inline-block;
+
+    color:
+    rgba(255,255,255,0.85);
+
+    text-decoration:none;
+
+    font-weight:500;
+
+    transition:
+    transform .15s ease-out,
+    color .25s ease;
+
+    will-change:transform;
+}
+
+/* Neon glow */
+
+.nav-link:hover{
+    color:white;
+
+    text-shadow:
+    0 0 10px #8b5cf6,
+    0 0 20px #8b5cf6,
+    0 0 30px #8b5cf6;
+}
+
+/* animated underline */
+
+.nav-link::after{
+    content:"";
+
+    position:absolute;
+
+    bottom:-8px;
+    left:50%;
+
+    width:0;
+    height:2px;
+
+    transform:translateX(-50%);
+
+    background:
+    linear-gradient(
+      90deg,
+      #8b5cf6,
+      #00ffb3
+    );
+
+    transition:0.35s;
+}
+
+.nav-link:hover::after{
+    width:100%;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.contact-btn{
+    border:none;
+
+    padding:12px 22px;
+
+    border-radius:999px;
+
+    cursor:pointer;
+
+    color:white;
+
+    background:
+    linear-gradient(
+      135deg,
+      #8b5cf6,
+      #6d28d9
+    );
+
+    font-weight:600;
+
+    transition:.3s;
+}
+
+.contact-btn:hover{
+    transform:translateY(-2px);
+
+    box-shadow:
+    0 0 20px rgba(139,92,246,.7);
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:768px){
+
+    .navbar-island{
+        height:65px;
+        padding:0 20px;
+    }
+
+    .nav-links{
+        gap:20px;
+    }
+
+    .nav-link{
+        font-size:.9rem;
+    }
+
+    .contact-btn{
+        display:none;
+    }
+}
